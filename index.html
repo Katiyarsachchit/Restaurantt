@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Royal Spice | Authentic Indian Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">The Royal Spice 🌶️</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#reservation" class="btn-nav">Book a Table</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience the Taste of Royalty</h1>
+            <p>Authentic spices, fresh ingredients, and an unforgettable atmosphere.</p>
+            <a href="#menu" class="btn-main">View Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="container">
+        <h2 class="section-title">Our Specials</h2>
+        <div class="menu-grid">
+            
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&q=80" alt="Butter Chicken">
+                <div class="menu-details">
+                    <h3>Royal Butter Chicken</h3>
+                    <p>Tender chicken cooked in a rich, creamy tomato gravy.</p>
+                    <span class="price">₹450</span>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Salad">
+                <div class="menu-details">
+                    <h3>Garden Fresh Salad</h3>
+                    <p>Organic greens with a lemon-honey vinaigrette.</p>
+                    <span class="price">₹250</span>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500&q=80" alt="Biryani">
+                <div class="menu-details">
+                    <h3>Hyderabadi Dum Biryani</h3>
+                    <p>Aromatic basmati rice cooked with saffron and spices.</p>
+                    <span class="price">₹550</span>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=80" alt="Dessert">
+                <div class="menu-details">
+                    <h3>Saffron Kulfi</h3>
+                    <p>Traditional Indian ice cream topped with pistachios.</p>
+                    <span class="price">₹180</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="reviews" class="bg-light">
+        <h2 class="section-title">What Customers Say</h2>
+        <div class="review-container">
+            <div class="review-card">
+                <p>"The best biryani I have had in years! The ambiance is stunning."</p>
+                <h4>- Aditi Rao</h4>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+            <div class="review-card">
+                <p>"Great service and affordable prices for such high quality."</p>
+                <h4>- Rahul Sharma</h4>
+                <div class="stars">⭐⭐⭐⭐☆</div>
+            </div>
+            <div class="review-card">
+                <p>"The Butter Chicken is a must-try. Highly recommended!"</p>
+                <h4>- Sneha Gupta</h4>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="container">
+        <div class="reservation-box">
+            <h2>Book Your Table</h2>
+            <p>Reserve a spot for an unforgettable dining experience.</p>
+            
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="4">3-4 People</option>
+                        <option value="6+">5+ People</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-main">Confirm Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 The Royal Spice. All rights reserved.</p>
+        <p>Location: Connaught Place, New Delhi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
